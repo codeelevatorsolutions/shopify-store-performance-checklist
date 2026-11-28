@@ -218,6 +218,7 @@ https://codeelevatorsolutions.com/blog/shopify-checkout-optimization-how-to-redu
 
 https://codeelevatorsolutions.com/blog/shopify-product-page-optimization-best-practices-for-seo-and-sales/
 
+https://codeelevatorsolutions.com/blog/how-much-does-it-cost-to-hire-a-shopify-developer-in-australia/
 
 https://codeelevatorsolutions.com/blog/shopify-vs-shopify-plus-which-platform-is-right-for-your-business/
 
